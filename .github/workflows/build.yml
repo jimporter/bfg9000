@@ -28,7 +28,7 @@ jobs:
           # Old Python builds
           - {os: ubuntu-24.04, python-version: '3.8', compiler: default,
              backends: [ninja, make], flags: -Wall -Werror}
-          - {os: ubuntu-latest, python-version: '3.9', compiler: default,
+          - {os: ubuntu-24.04, python-version: '3.9', compiler: default,
              backends: [ninja, make], flags: -Wall -Werror}
 
           # Clang builds
