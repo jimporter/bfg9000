@@ -71,6 +71,16 @@ see the [documentation][getting-started].
 
 This project is licensed under the [BSD 3-clause license](LICENSE).
 
+## Contributing
+
+If you're interested in contributing to bfg9000, check out the
+[Contributing][contributing] section of the documentation for info on how to get
+started.
+
+### AI Contribution Guidelines
+
+Don't.
+
 [pypi-image]: https://img.shields.io/pypi/v/bfg9000.svg
 [pypi-link]: https://pypi.python.org/pypi/bfg9000
 [documentation-image]: https://img.shields.io/badge/docs-bfg9000-blue.svg
@@ -87,3 +97,4 @@ This project is licensed under the [BSD 3-clause license](LICENSE).
 [setuptools]: https://pythonhosted.org/setuptools/
 [ppa]: https://launchpad.net/~jimporter/+archive/ubuntu/stable
 [getting-started]: https://jimporter.github.io/bfg9000/latest/getting-started
+[contributing]: https://jimporter.github.io/bfg9000/latest/getting-started

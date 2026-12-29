@@ -53,5 +53,9 @@ command like so:
 $ python setup.py lint
 ```
 
+## AI Contribution Guidelines
+
+Don't.
+
 [new-issue]: {{ config.repo_url }}issues/new
 [flake8]: https://flake8.readthedocs.org/en/latest/
